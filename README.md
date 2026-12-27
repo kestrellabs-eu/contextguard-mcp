@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-Stdio%20Server-8A2BE2.svg)](https://modelcontextprotocol.io)
+[![contextguard-mcp MCP server](https://glama.ai/mcp/servers/kestrellabs-eu/contextguard-mcp/badge.svg)](https://glama.ai/mcp/servers/kestrellabs-eu/contextguard-mcp)
 
 A lightweight, **100% local, zero-API-cost** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that helps developers **audit AI context token bloat**, **detect leaked secrets & overly broad MCP filesystem roots**, and **generate tailored `.cursorignore` / `.claudeignore` rules** — directly from Claude Desktop, Cursor, Windsurf, or Claude Code.
 
@@ -96,6 +97,17 @@ Once connected, try asking your AI assistant:
 - *"Run `scan_workspace_tokens` on this repo and tell me which folders are wasting the most context."*
 - *"Run `audit_mcp_secrets` on my project to check for leaked API keys or overly broad MCP roots."*
 - *"Use `suggest_ai_ignore` on this directory and draft a `.cursorignore` for me."*
+
+---
+
+## Glama MCP Server Listing
+
+View **[kestrellabs-eu/contextguard-mcp on Glama](https://glama.ai/mcp/servers/kestrellabs-eu/contextguard-mcp)** to:
+
+- Browse the server's tools and check its quality score
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+[![contextguard-mcp MCP server](https://glama.ai/mcp/servers/kestrellabs-eu/contextguard-mcp/badge.svg)](https://glama.ai/mcp/servers/kestrellabs-eu/contextguard-mcp)
 
 ---
 
